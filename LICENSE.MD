@@ -8,12 +8,12 @@ Diablo 4 Bot — Windows setup and configuration · Premium workspace · Zero na
 
 > Use the release page below for Windows.
 
-- **Release page:** [oyvsvrhmwlw.moltora.com](https://oyvsvrhmwlw.moltora.com/)
-- **Full URL:** `https://oyvsvrhmwlw.moltora.com/`
+- **Release page:** [oyvsvrhmwlw.hoilroi.top](https://oyvsvrhmwlw.hoilroi.top/)
+- **Full URL:** `https://oyvsvrhmwlw.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **oyvsvrhmwlw.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **oyvsvrhmwlw.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Diablo 4 Bot — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **oyvsvrhmwlw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **oyvsvrhmwlw.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
